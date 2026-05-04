@@ -10,7 +10,7 @@
 
 <!-- Profile Views + Followers Badges -->
 ![Profile Views](https://komarev.com/ghpvc/?username=mouadiZakaria&color=00d4ff&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub followers](https://img.shields.io/github/followers/ZekariaMoadi?style=for-the-badge&color=00d4ff&labelColor=0d1117&label=FOLLOWERS)
+![GitHub followers](https://img.shields.io/github/followers/mouadiZakaria?style=for-the-badge&color=00d4ff&labelColor=0d1117&label=FOLLOWERS)
 
 </div>
 
